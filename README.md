@@ -2,7 +2,7 @@
 
 A centralized web platform for VIT students — marketplace, canteen ordering, bus booking, and campus notices, all in one place instead of scattered across WhatsApp groups and physical queues.
 
-Built as a Software Engineering college project, with a working PWA, a REST API backend, and a MongoDB database behind it.
+Built as a Software Engineering college project, with a React frontend, a REST API backend, and a MongoDB database behind it.
 
 ## Features
 
